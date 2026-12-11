@@ -454,6 +454,10 @@
                   onsubmit="handleFormSubmit()" 
                   class="space-y-6">
 
+                <!-- Google 表單標準背景接收參數 (確保現代 Google Forms 引擎正確寫入資料) -->
+                <input type="hidden" name="fvv" value="1">
+                <input type="hidden" name="pageHistory" value="0">
+
                 <!-- 1. 姓名 -->
                 <div>
                     <label class="block text-sm font-medium text-morandi-text mb-2">
